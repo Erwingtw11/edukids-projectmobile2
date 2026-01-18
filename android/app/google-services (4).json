@@ -1,0 +1,47 @@
+{
+  "project_info": {
+    "project_number": "425269868572",
+    "project_id": "edukids-app-ed103",
+    "storage_bucket": "edukids-app-ed103.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:425269868572:android:18f291d0130726d9e887d9",
+        "android_client_info": {
+          "package_name": "com.channel.edukids"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "425269868572-qncfsm4b3vu4e3rpp81uvbv9ng1vrbe7.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.channel.edukids",
+            "certificate_hash": "d624a0bbd5b8d3855a803bd1ba4067aa51ef49a5"
+          }
+        },
+        {
+          "client_id": "425269868572-mquftcbdh9oj4q4s73os7h1f9iavln75.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCTfyG69xpZwM39dMc8jLH5-OBsfhmF6PE"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "425269868572-mquftcbdh9oj4q4s73os7h1f9iavln75.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
